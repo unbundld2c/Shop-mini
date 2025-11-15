@@ -1,0 +1,19 @@
+{
+  "name": "Registry",
+  "handle": "registry",
+  "version": "1.0.0",
+  "description": "Create gift registries from your wishlist",
+  "icon": "icon.png",
+  "privacy_policy": "https://yourcompany.com/privacy",
+  "permissions": [],
+  "scopes": [
+    "openid",
+    "user-scopes:read"
+  ],
+  "entry_points": [
+    {
+      "type": "DEFAULT_CARD",
+      "location": "ACCOUNT_PAGE"
+    }
+  ]
+}
